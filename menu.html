@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — The Lemon Co.</title>
+  <meta name="description" content="Explore our full menu of premium lemon-based beverages.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍋</text></svg>">
+</head>
+<body>
+
+  <header class="header scrolled">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#F5C518"/><ellipse cx="16" cy="17" rx="9" ry="10" fill="#FFE566"/><path d="M16 7c-1 0-2.5-2-2-4s3-2.5 4-1.5 0 3-1 4c-.3.3-.6.5-1 1.5z" fill="#4A7A2E"/></svg>
+        The Lemon Co.
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About Us</a>
+        <a href="franchise.html">Franchise</a>
+        <a href="contact.html">Contact</a>
+        <a href="franchise.html" class="btn btn-gold btn-sm nav-cta">Franchise Now</a>
+      </nav>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="nav-mobile"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a href="franchise.html">Franchise</a><a href="contact.html">Contact</a></nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="label label-coral reveal">Our Menu</p>
+      <h1 class="h-xl reveal" style="margin-top: 12px;">Every Sip, <span class="gradient-text">Crafted.</span></h1>
+      <p class="subtext center reveal" style="margin-top: 16px;">Premium lemon-based beverages made with freshly squeezed lemons and all-natural ingredients.</p>
+    </div>
+  </section>
+
+  <section class="s-pad" style="padding-top: 0;">
+    <div class="container">
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-category="old-fashioned">Old-Fashioned</button>
+        <button class="menu-tab" data-category="fresh-flavored">Fresh-Flavored</button>
+        <button class="menu-tab" data-category="premium-blends">Premium Blends</button>
+        <button class="menu-tab" data-category="hot-lemonade">Hot Lemonade</button>
+        <button class="menu-tab" data-category="frozen-series">Frozen Series</button>
+        <button class="menu-tab" data-category="smoothies">Smoothies</button>
+      </div>
+
+      <div class="menu-category active" data-category="old-fashioned">
+        <div class="menu-cat-head"><h2 class="h-md">Old-Fashioned Lemonade</h2><p>Nothing beats the timeless refreshment of old-fashioned lemonade! Freshly squeezed lemons, a touch of sugar, and ice-cold water — pure, nostalgic bliss.</p></div>
+        <div class="sizes-grid">
+          <div class="size-card"><div class="size-label">12 oz.</div><div class="size-price"><span>₱</span>60</div></div>
+          <div class="size-card"><div class="size-label">22 oz.</div><div class="size-price"><span>₱</span>85</div></div>
+          <div class="size-card"><div class="size-label">1 Liter</div><div class="size-price"><span>₱</span>135</div></div>
+        </div>
+      </div>
+
+      <div class="menu-category" data-category="fresh-flavored">
+        <div class="menu-cat-head"><h2 class="h-md">Fresh-Flavored Lemonade</h2><p>Bursting with vibrant taste and natural sweetness — a refreshing twist on a classic favorite.</p></div>
+        <div class="sizes-grid">
+          <div class="size-card"><div class="size-label">12 oz.</div><div class="size-price"><span>₱</span>75</div></div>
+          <div class="size-card"><div class="size-label">22 oz.</div><div class="size-price"><span>₱</span>135</div></div>
+          <div class="size-card"><div class="size-label">1 Liter</div><div class="size-price"><span>₱</span>210</div></div>
+        </div>
+        <div class="variants"><h3>Available Variants</h3><div class="variant-list"><span class="variant-tag">Coco Lemonade</span><span class="variant-tag">Strawberry Lemonade</span><span class="variant-tag">Ginger Lemonade</span><span class="variant-tag">Cucumber Lemonade</span><span class="variant-tag">Mango Lemonade</span><span class="variant-tag">Watermelon Lemonade</span></div></div>
+      </div>
+
+      <div class="menu-category" data-category="premium-blends">
+        <div class="menu-cat-head"><h2 class="h-md">Premium Blends</h2><p>Exceptional taste meets superior quality — innovative flavor combinations for a luxurious experience.</p></div>
+        <div class="sizes-grid">
+          <div class="size-card"><div class="size-label">12 oz.</div><div class="size-price"><span>₱</span>80</div></div>
+          <div class="size-card"><div class="size-label">22 oz.</div><div class="size-price"><span>₱</span>140</div></div>
+          <div class="size-card"><div class="size-label">1 Liter</div><div class="size-price"><span>₱</span>215</div></div>
+        </div>
+        <div class="variants"><h3>Available Variants</h3><div class="variant-list"><span class="variant-tag">Yakult Lemonade</span><span class="variant-tag">Lemon Coffee</span><span class="variant-tag">Honey Lemonade</span></div></div>
+      </div>
+
+      <div class="menu-category" data-category="hot-lemonade">
+        <div class="menu-cat-head"><h2 class="h-md">Hot Lemonade</h2><p>Cozy comfort for chilly days — freshly squeezed lemons with a touch of honey.</p></div>
+        <div class="sizes-grid">
+          <div class="size-card"><div class="size-label">Hot Old-Fashioned</div><div class="size-price"><span>₱</span>80</div><div class="size-label" style="margin-top:8px">12 oz.</div></div>
+          <div class="size-card"><div class="size-label">Hot Ginger</div><div class="size-price"><span>₱</span>95</div><div class="size-label" style="margin-top:8px">12 oz.</div></div>
+          <div class="size-card"><div class="size-label">Hot Lemon Coffee</div><div class="size-price"><span>₱</span>95</div><div class="size-label" style="margin-top:8px">12 oz.</div></div>
+          <div class="size-card"><div class="size-label">Hot Honey</div><div class="size-price"><span>₱</span>95</div><div class="size-label" style="margin-top:8px">12 oz.</div></div>
+        </div>
+      </div>
+
+      <div class="menu-category" data-category="frozen-series">
+        <div class="menu-cat-head"><h2 class="h-md">Frozen Series</h2><p>The ultimate chill — icy beverages blending classic lemonade with refreshing flavors.</p></div>
+        <div class="sizes-grid">
+          <div class="size-card"><div class="size-label">12 oz.</div><div class="size-price"><span>₱</span>95</div></div>
+          <div class="size-card"><div class="size-label">22 oz.</div><div class="size-price"><span>₱</span>155</div></div>
+        </div>
+        <div class="variants"><h3>Available Variants</h3><div class="variant-list"><span class="variant-tag">Lemon Coffee</span><span class="variant-tag">Yakult Lemonade</span><span class="variant-tag">Coco Lemonade</span><span class="variant-tag">Strawberry Lemonade</span><span class="variant-tag">Cucumber Lemonade</span><span class="variant-tag">Mango Lemonade</span><span class="variant-tag">Watermelon Lemonade</span></div></div>
+      </div>
+
+      <div class="menu-category" data-category="smoothies">
+        <div class="menu-cat-head"><h2 class="h-md">Lemon-Based Smoothies</h2><p>Bright lemon flavor blended with nutritious ingredients — a deliciously healthy boost.</p></div>
+        <div class="sizes-grid">
+          <div class="size-card"><div class="size-label">12 oz.</div><div class="size-price"><span>₱</span>130</div></div>
+          <div class="size-card"><div class="size-label">22 oz.</div><div class="size-price"><span>₱</span>190</div></div>
+        </div>
+        <div class="variants"><h3>Available Variants</h3><div class="variant-list"><span class="variant-tag">Energy in a Cup</span><span class="variant-tag">Happiness in a Cup</span><span class="variant-tag">Love in a Cup</span><span class="variant-tag">Sunshine in a Cup</span></div></div>
+      </div>
+
+      <p class="menu-note">*Prices and availability may vary per location</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#F5C518"/><ellipse cx="16" cy="17" rx="9" ry="10" fill="#FFE566"/><path d="M16 7c-1 0-2.5-2-2-4s3-2.5 4-1.5 0 3-1 4c-.3.3-.6.5-1 1.5z" fill="#4A7A2E"/></svg>The Lemon Co.</a><p>Premium lemon-based beverages crafted with fresh ingredients since 2015.</p><div class="footer-social"><a href="#">FB</a><a href="#">IG</a></div></div>
+        <div class="footer-col"><h4>Navigate</h4><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="franchise.html">Franchise</a><a href="contact.html">Contact</a><a href="#">Careers</a></div>
+        <div class="footer-col"><h4>Products</h4><a href="menu.html">Old-Fashioned</a><a href="menu.html">Fresh-Flavored</a><a href="menu.html">Premium Blends</a><a href="menu.html">Frozen Series</a></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2025 The Lemon Co. All rights reserved.</span><a href="#">Privacy Policy</a></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
